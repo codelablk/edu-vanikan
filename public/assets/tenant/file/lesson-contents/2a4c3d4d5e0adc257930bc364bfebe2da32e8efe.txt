@@ -1,0 +1,66 @@
+Dear Support Team,
+
+
+I hope this message finds you well. I am writing to report several issues I've encountered while using the platform.
+Below is a detailed list of the problems:
+
+Admin Management
+Role & Permissions: Unable to add new roles or permissions.
+Registered Admins: Unable to add new registered admins.
+
+Payment Gateways
+Offline Gateways: The feature is not working as expected.
+
+General Settings
+Website Title: The title is showing the same across all pages, not updating dynamically.
+
+Page Headings
+Update Page Headings: This feature is working correctly.
+
+Blog Management
+Categories: The "Add" button is not working, while the "Edit" button functions as expected.
+Posts: Similar to Categories, the "Add" button is non-functional, but the "Edit" button works.
+Custom Pages: The "Add" button is not working, while the "Edit" button is operational.
+
+Vendors Management
+Vendors Management: The "Add" button is not working.
+
+
+Other Sections (Working Correctly)
+Announcement Popups
+Advertisement
+FAQ Management
+Footer
+Support Tickets
+
+
+
+User Management
+Edit and Delete Options: Only the Edit and Delete options are working.
+Error on Adding Images: An error message appears stating, "The gallery image field is required," even when an image is provided.
+
+
+Additional Issues
+Country Selection: Only four countries are available, and India is not listed.
+Image Uploading: The image uploading size is not mentioned, and after uploading all images, it is unclear whether the data is stored or not.
+
+Amenities Option: There should be more options available.
+Longitude and Latitude Problem: The fields are not functioning as expected.
+Gallery Image Error: If I bypass the gallery image error and submit the form, there is no confirmation or indication whether the data is saved or editable.
+
+
+
+Please look into these issues as soon as possible, as they are affecting the overall functionality and usability of the platform.
+
+
+
+Website info:
+
+1) website link::https://dreamrealtors.in/
+2) website admin panel access::
+3) cpanel / FTP access:
+url:https://dreamrealtors.in:2083/
+username-dream
+password-Dream@1223
+
+Thank you for your prompt attention to these matters. I look forward to your assistance.
